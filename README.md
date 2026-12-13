@@ -2,7 +2,7 @@
 
 Eine kleine Sammlung von Pixel-Retro-Spielen mit Highscores im Stil alter Spielhallen. Entwickelt von **M1000 Games**.
 
-▶️ **Jetzt spielen:** https://claude.ai/artifact/HPY6aWACCvyTdZkEcwRztp
+▶️ **Jetzt spielen:** https://m1000games.github.io/m1000retro/
 
 ![M1000 Games Logo](logo.png)
 
